@@ -1,4 +1,4 @@
- #!/bin/bash
+#!/bin/bash
 INPUT=$(cat)
 TRANSCRIPT_PATH=$(echo "$INPUT" | jq -r '.transcript_path')
 TRIGGER=$(echo "$INPUT" | jq -r '.trigger')
