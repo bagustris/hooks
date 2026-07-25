@@ -1,6 +1,6 @@
-# hooks
+# pre-compact
 
-Personal Claude Code hook scripts, installed globally at `~/.claude/hooks`.
+Personal Claude Code hook scripts to export chat before compact a session, installed globally at `~/.claude/hooks`.
 
 ## PreCompact: transcript backup
 
@@ -27,8 +27,7 @@ Backups land per-project at:
 
 ### Install
 
-1. Clone this repo to `~/.claude/hooks` (already the case if you're reading
-   this from there).
+1. Copy backup-transcript to `~/.claude/hooks`.
 2. `chmod +x ~/.claude/hooks/backup-transcript.sh`
 3. Merge `settings.json`'s `PreCompact` block into your `~/.claude/settings.json`.
 
